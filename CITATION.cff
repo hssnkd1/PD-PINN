@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these programs or benchmark results, cite the versioned release."
+title: "Polar gradient matching for periodic Navier–Stokes PINNs"
+type: software
+authors:
+  - given-names: Hassan
+    family-names: Al-Mahdawi
+version: 1.0.0
+abstract: "Python implementation and reproducibility data for standard, Cartesian-gradient, and polar-gradient physics-informed neural networks on two periodic two-dimensional Navier–Stokes benchmarks."
+keywords:
+  - physics-informed neural networks
+  - Navier–Stokes equations
+  - polar decomposition
+  - computational fluid dynamics
